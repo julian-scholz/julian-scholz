@@ -29,7 +29,9 @@ export default [
       }).rules,
       "@stylistic/quotes": ["error", "single", {avoidEscape: true, allowTemplateLiterals: "always"}],
       "@stylistic/operator-linebreak": ["error", "after", {overrides: {"?": "before", ":": "before", "|": "before"}}],
-      "@stylistic/lines-between-class-members": "off"
+      "@stylistic/lines-between-class-members": "off",
+      "@stylistic/list-style": ["error", {overrides: {"()": "off", "[]": "off"}}],
+      "@stylistic/array-bracket-spacing": ["error", "never"]
     },
   },
   {
