@@ -38,7 +38,7 @@
     "favoritesLampOffLabel": "Licht ausschalten",
     "favoritesLampOnLabel": "Licht einschalten",
     "favoritesBackgroundImageAlt": "Landschaft mit weitem Blick in die Ferne.",
-    "footerCopyright": "JS-001 · © {$INTERPOLATION} Julian Scholz",
+    "footerCopyright": "© {$INTERPOLATION} Julian Scholz · Credits",
     "legalNoticeTitle": "Impressum",
     "privacyPolicyTitle": "Datenschutzerklärung",
     "headerHeading": "Willkommen auf meiner Website!",
