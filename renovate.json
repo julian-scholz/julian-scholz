@@ -7,11 +7,11 @@
     ":separateMultipleMajorReleases"
   ],
   "timezone": "Europe/Berlin",
-  "schedule": ["* * 1 * *"],
+  "schedule": ["* * 1,15 * *"],
   "prHourlyLimit": 0,
   "lockFileMaintenance": {
     "enabled": true,
-    "schedule": ["* 0-3 2 * *"],
+    "schedule": ["* 0-3 2,16 * *"],
     "automerge": true
   },
   "platformAutomerge": false,
